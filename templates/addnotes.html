@@ -1,0 +1,52 @@
+{% extends 'dashboard.html' %}
+{% block content %}
+    <style>
+        .d{
+            /* border: 2px double green;
+            border-radius: 10px;
+            margin-top: 2%;
+            margin-left: 32%;
+            margin-right: 32%;
+            padding: 10px;
+            background-color: aquamarine; */
+
+        border: 2px double green;
+        border-radius: 10px;
+        width: 50%;
+        margin: 2% auto;
+        padding: 20px;
+        background: linear-gradient(to right, #2193b0, #6dd5ed);
+
+
+         .d input[type="text"],
+        .d textarea {
+            width: 100%;             /* Full width of the container */
+            padding: 10px;           /* Inner spacing */
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        .d textarea {
+            height: 200px;           /* Height control */
+            resize: vertical;        /* Allow vertical resizing */
+        }
+
+    }
+    </style>
+</head>
+<body>
+    <center>
+        <div class="d">
+            <form method="post">
+            <label for="">Enter Title: </label> <br>
+            <input type="text" name="title" required><br><br>
+            <label>Description: </label><br>
+           <textarea name="description" id="description"></textarea><br><br>
+            <button>Submit</button>
+        </form>
+        </div>
+    </center>
+</body>
+{% endblock %}

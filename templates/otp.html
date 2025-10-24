@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP moduem</title>
+</head>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+      
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+<body>
+    <center><h2>Enter OTP</h2>
+    <form method="POST">
+      <input type="text" name="otp" placeholder="Enter OTP" required /><br>
+      <button type="submit">Submit</button><br>
+    </form></center>
+</body>
+</html>

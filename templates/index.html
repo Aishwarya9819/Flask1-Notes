@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 100vh;
+      background: linear-gradient(135deg, #1e3c72, #2a5298); /* Blue gradient */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+    }
+
+    button {
+      background-color: #ffffff;
+      color: #2a5298;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #2a5298;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Welcome to Simple Notes App Management</h1>
+    <a href="{{ url_for('register') }}"><button>Sign Up</button></a><br><br>
+    <a href="{{ url_for('userlogin') }}"><button>Sign In</button></a><br><br>
+  </div>
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>Welcome to Simple Notes App Management</h1>
+    <a href="{{url_for('register')}}"><button>SignUp</button></a><br><br>
+    <a href="{{url_for('userlogin')}}"><button>SignIn</button></a><br><br></center>
+</body>
+</html> -->
